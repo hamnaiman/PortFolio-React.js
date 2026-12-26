@@ -11,6 +11,14 @@ const projects = [
     url: "https://research-paper-project-alpha.vercel.app/",
   },
   {
+    title: "Pexsen Website",
+    description: "A website currently in progress with a chatbot connected to Google Sheets.",
+    technologies: ["MERN Stack", "Chatbot", "Google Sheets"],
+    aiHighlight: "CHATBOT · GOOGLE SHEETS",
+    status: "Ongoing",
+    url: "https://pexsen-website.vercel.app/",
+  },
+  {
     title: "Premium Look Texture",
     description: "A website for Premium Look Texture.",
     technologies: ["MERN Stack"],
@@ -44,14 +52,6 @@ const projects = [
     technologies: ["MERN Stack"],
     status: "Ongoing",
     url: "https://spiral-academy-frontend.vercel.app/",
-  },
-  {
-    title: "Pexsen Website",
-    description: "A website currently in progress with an integrated chatbot.",
-    technologies: ["MERN Stack", "Chatbot"],
-    aiHighlight: "AI CHATBOT",
-    status: "Ongoing",
-    url: "https://pexsen-website.vercel.app/",
   },
 ];
 
