@@ -91,13 +91,13 @@ const Projects = () => {
                 </span>
               )}
             </div>
-            <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
             {project.aiHighlight && (
               <div className="mb-3 inline-flex w-fit items-center gap-2 rounded-lg border border-fuchsia-400/50 bg-gradient-to-r from-fuchsia-500/20 to-violet-500/20 px-3 py-2 text-xs font-bold tracking-wider text-fuchsia-200 shadow-[0_0_18px_rgba(217,70,239,0.16)]">
                 <span aria-hidden="true">✦</span>
                 <span>{project.aiHighlight}</span>
               </div>
             )}
+            <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
             <p className="text-sm text-gray-300 leading-6 flex-grow">
               {project.description}
             </p>
